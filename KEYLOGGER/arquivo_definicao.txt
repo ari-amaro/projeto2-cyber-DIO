@@ -1,0 +1,4 @@
+1 - Vai ficar em execuçao
+2 - Capturar todas as teclas
+3 - o que digitado, gravar em um arquivo
+4 - mostrar tudo o que foi digitado em sequencia 
